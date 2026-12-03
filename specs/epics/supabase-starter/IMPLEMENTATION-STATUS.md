@@ -173,7 +173,8 @@ Two defects `baseline-v1` shipped in every product:
   Vercel. `components/deploy-button.tsx` is gone, and so is its use in the
   home page and the protected layout. The tutorial's Vercel-only step
   (`sign-up-user-steps.tsx`, shown only when `VERCEL_ENV` is set) never
-  renders on Cloudflare and is left as upstream wrote it.
+  rendered on Cloudflare, and is removed so a product carries no Vercel
+  instructions.
 
 One origin, one setting: the supabase root reads the same `SITE_URL` (the
 runner exports an environment's `env:` to every job of it) and makes it
